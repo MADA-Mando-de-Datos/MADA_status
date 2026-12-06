@@ -5,20 +5,20 @@
     "icon": "https://icons.duckduckgo.com/ip3/madamexico.me.ico",
     "slug": "mada-core-odoo-erp",
     "status": "down",
-    "uptime": "98.90%",
-    "uptimeDay": "99.91%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "98.90%",
+    "uptime": "98.81%",
+    "uptimeDay": "91.34%",
+    "uptimeWeek": "98.76%",
+    "uptimeMonth": "99.72%",
+    "uptimeYear": "98.81%",
     "time": 1387,
-    "timeDay": 9928,
+    "timeDay": 19281,
     "timeWeek": 3418,
     "timeMonth": 1355,
     "timeYear": 1387,
     "dailyMinutesDown": {
       "2026-11-04": 1055,
       "2026-11-03": 396,
-      "2026-12-06": 1
+      "2026-12-06": 125
     }
   },
   {
@@ -27,20 +27,20 @@
     "icon": "https://icons.duckduckgo.com/ip3/cloud.0gerardo0.engineer.ico",
     "slug": "mada-cloud-nextcloud",
     "status": "down",
-    "uptime": "98.90%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "98.90%",
+    "uptime": "98.81%",
+    "uptimeDay": "91.43%",
+    "uptimeWeek": "98.78%",
+    "uptimeMonth": "99.72%",
+    "uptimeYear": "98.81%",
     "time": 1158,
-    "timeDay": 9857,
+    "timeDay": 19384,
     "timeWeek": 3197,
     "timeMonth": 1205,
     "timeYear": 1158,
     "dailyMinutesDown": {
       "2026-11-04": 1055,
       "2026-11-03": 395,
-      "2026-12-06": 0
+      "2026-12-06": 123
     }
   }
 ]
